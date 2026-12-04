@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="237" viewBox="0 0 412 237" role="img" aria-label="CaveMindLabs, applied AI research and engineering studio. Incubating intelligent systems that remember, perceive and adapt.">
+  <defs><radialGradient id="bg" cx="0.9" cy="1" r="1.1"><stop offset="0" stop-color="#16323d"/><stop offset="0.5" stop-color="#0a1a22"/><stop offset="1" stop-color="#03080c"/></radialGradient><clipPath id="round"><rect width="404" height="233" rx="12"/></clipPath></defs>
+  <g clip-path="url(#round)"><rect width="404" height="233" fill="url(#bg)"/></g>
+  <rect x="0.5" y="0.5" width="403" height="232" rx="12" fill="none" stroke="#1f3f4c"/>
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif" transform="translate(0,0.0)"><text x="28" y="70" font-size="44" font-weight="600" fill="#e6f1f5" letter-spacing="0.4">CaveMindLabs</text><text x="30" y="104" font-size="20" fill="#8cc4d8">Applied AI research and</text><text x="30" y="130" font-size="20" fill="#8cc4d8">engineering studio</text><rect x="30" y="148" width="48" height="2.5" rx="1.2" fill="#6fb7d0" fill-opacity="0.9"/><text x="30" y="178" font-size="15" fill="#9cc9da">Incubating intelligent systems that remember,</text><text x="30" y="199" font-size="15" fill="#9cc9da">perceive and adapt.</text></g>
+</svg>
